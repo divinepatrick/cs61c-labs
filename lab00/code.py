@@ -7,9 +7,11 @@ def get_airspeed_velocity_of(unladen_swallow):
 # pretend there's code here...
 
 def fizzbuzz(num):
-  if num == 3: # edit this line
+  if sum([num % 3 == 0, num % 5 == 0]) == 2:  # edit this line
+    print(f"{num}: fizzbuzz")
+  elif [x for x in range(1, num + 1) if x * 3 == num]:  # edit this line
     print(f"{num}: fizz")
-  if num == 5: # edit this line
+  elif any(num - 5 * k == 0 for k in range(num + 1)):  # edit this line
     print(f"{num}: buzz")
 
 for i in range(1, 20):
